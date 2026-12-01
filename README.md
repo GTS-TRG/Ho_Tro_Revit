@@ -13,6 +13,8 @@ Tên family/type đặt theo BEP dự án (mục 8.2.4.2): `RFR_T_<Hệ>_<Mô t�
 | `tools/DxfSym/` | Công cụ đọc block CAD chuẩn công ty (DXF) → file đặc tả ký hiệu cho add-in |
 | `cad/` | Bản vẽ ký hiệu chuẩn công ty (DWG/DXF) và bảng tra block (`legend/legend.tsv`) |
 
+**Repo này là nguồn chính** của thư viện family: sửa family ở đây rồi commit/push. Thư mục `Family SUA` trên Google Drive chỉ là bản sao cũ.
+
 File `.rfa` và `.dwg` lưu bằng **Git LFS** — cài Git LFS trước khi clone (`git lfs install`).
 
 ## Quy ước family

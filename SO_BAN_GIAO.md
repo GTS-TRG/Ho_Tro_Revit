@@ -15,8 +15,9 @@ Cập nhật: 01/12/2026. Repo: https://github.com/GTS-TRG/Ho_Tro_Revit (bản c
 
 | Nội dung | Đường dẫn |
 |---|---|
-| Family đang dùng (bản gốc làm việc) | `H:\My Drive\00. Data\Revit Family Devices\Family SUA\RFR_T_*.rfa` (bản sao trong repo: `families/`) |
-| Model 3D đã làm sạch | `Family SUA\_BIMobject_3D\RFR_3D_*.rfa` (repo: `families/3D_models/`) |
+| **Family (nguồn chính)** | repo: `families/RFR_T_*.rfa` |
+| **Model 3D đã làm sạch (nguồn chính)** | repo: `families/3D_models/RFR_3D_*.rfa` |
+| Bản sao cũ trên Google Drive (không sửa nữa) | `H:\My Drive\00. Data\Revit Family Devices\Family SUA\` |
 | File gốc tải BIMobject (còn tên hãng, **không** đưa lên repo) | `Family SUA\_BIMobject_Goc\` |
 | Backup trước khi thay 3D | `Family SUA\_BACKUP_truoc_3D_BIMobject\` (đợt 1), `..._dot2\` (đợt 2), cũ hơn: `Family SUA_BACKUP_2026-12-01`, `Family SUA_BACKUP_truoc_2D` |
 | Project thử | `Family SUA\SYMBOL 2D\TEST\TEST_3D_BIMobject.rvt`, `TEST_3D_BIMobject_2.rvt` |
@@ -75,7 +76,9 @@ Ba family IntercomHandset (Apartment/Guard/Visitor) dùng ký hiệu tạm `WIP2
       trong project phải đổi sang family mới trước khi nạp lại.
 
 ### 4.6 Quản lý dữ liệu
-- [ ] Chốt **nguồn chính**: Google Drive (`Family SUA`) hay repo. Hiện hai nơi giống nhau tại commit đầu; sửa một bên sẽ lệch.
+- [x] **Nguồn chính là repo** (chốt 01/12/2026). Sửa family trong `G:\01. Github\RFR-ELV-Families\families\`, commit rồi push.
+      `Family SUA` trên Google Drive chỉ còn là bản sao cũ (giống repo tại commit `8241e0e`), không sửa ở đó nữa.
+- [ ] Job add-in cũ trỏ tới `Family SUA` — các job mới phải trỏ vào thư mục `families/` của repo.
 - [ ] Log chạy job (`log2d.txt`, ảnh kiểm tra) nằm ở thư mục tạm của phiên Claude — không lưu lâu dài, không có trong repo.
 
 ## 5. Lưu ý khi làm tiếp
