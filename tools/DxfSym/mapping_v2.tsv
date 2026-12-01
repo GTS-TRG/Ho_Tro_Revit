@@ -1,0 +1,88 @@
+# family (= symbol name)	DWG block or BOX:<text>	wall side (none = centred: ceiling/floor/desk)	max size mm (paper, 1:100)
+RFR_T_FA_SmokeDetector_Addressable	smok	none	4.3
+RFR_T_FA_SmokeDetector_Conventional	My_EL_FA_KHOI_THUONG	none	4.3
+RFR_T_FA_HeatDetector_Addressable	HEAT	none	4.3
+RFR_T_FA_HeatDetector_Conventional	My_EL_FA_NHIET_THUONG	none	4.3
+RFR_T_FA_FireAlarmControlPanel	My_EL_FA_TU_FACP	top	4.3
+RFR_T_FA_AddressableModule	INTERFACE MODULE	none	4.3
+RFR_T_FA_ManualCallPoint_Addressable	My_EL_FA_NUT_DC	top	4.3
+RFR_T_FA_AlarmBell	BELL	bottom	4.3
+RFR_T_FA_HornStrobe_Addressable	My_EL_FA_CHUONGDEN_DC	bottom	4.3
+RFR_T_FA_HornStrobe_Conventional	BELL	bottom	4.3
+RFR_T_FA_SounderStrobe_WallMounted	BELL	bottom	4.3
+RFR_T_FA_BeamSmokeDetector_Receiver	My_EL_FA_BEAM_RX50	left	4.3
+RFR_T_FA_BeamSmokeDetector_Transmitter	My_EL_FA_BEAM_TX50	right	4.3
+RFR_T_FA_EndOfLineResistor	My_EL_FA_EOL	none	4.3
+RFR_T_FA_JunctionBox	My_EL_JB_THUONG	none	4.3
+RFR_T_FA_FlameDetector	My_EL_FA_LUA_CHONGNO	top	4.3
+RFR_T_FA_GasDetector	My_EL_FA_GAS_LPG	top	4.3
+RFR_T_DD_WifiAccessPoint_CeilingMounted	PUBLIC ACCESS POINT	none	4.3
+RFR_T_DD_WifiAccessPoint_WallMounted	My_EL_DATA_AP_TUONG	bottom	4.3
+RFR_T_DD_DataOutlet_Single	My_EL_DATA_RJ45	top	4.3
+RFR_T_DD_DataOutlet_Double	My_EL_DATA_RJ45_DOI	top	4.3
+RFR_T_DD_DataOutlet_Single_FloorMounted	My_EL_DATA_RJ45	none	4.3
+RFR_T_DD_TelephoneOutlet	My_EL_DATA_RJ45_IPPHONE	top	4.3
+RFR_T_DD_TelephoneOutlet_FloorMounted	My_EL_DATA_RJ45_IPPHONE	none	4.3
+RFR_T_DD_MediaBox_Apartment	MMB	top	4.3
+RFR_T_DD_MediaBox_Office	MMB	top	4.3
+RFR_T_DD_MainDistributionFrame	BOX:MDF	top	4.3
+RFR_T_DD_IntermediateDistributionFrame	BOX:IDF	top	4.3
+RFR_T_DD_FloorDistributionFrame	BOX:FDF	top	4.3
+RFR_T_DD_FiberOpticDistributionFrame	BOX:ODF	top	4.3
+RFR_T_EE_NetworkRack	BOX:RACK	top	4.3
+RFR_T_EE_TelecomCabinet	BOX:TEL	top	4.3
+RFR_T_SD_Camera_FixedDome	My_EL_CCTV_DOME1	none	4.3
+RFR_T_SD_Camera_SpeedDome	My_EL_CCTV_PTZ	none	4.3
+RFR_T_SD_Camera_Bullet	My_EL_CCTV_BULLET_TRONG	right	4.3
+RFR_T_SD_CameraController	BOX:CC	none	4.3
+RFR_T_SD_NetworkVideoRecorder	BOX:NVR	none	4.3
+RFR_T_SD_CCTVMonitor	My_EL_CCTV_MANHINH	none	4.3
+RFR_T_SD_Computer_CCTV	BOX:PC	none	4.3
+RFR_T_SD_CCTVCentralUnit	BOX:CCTV	none	4.3
+RFR_T_SD_AccessControlUnit	MCU	top	4.3
+RFR_T_CD_DoorController	SDCU	top	4.3
+RFR_T_SD_CardReader_Proximity	acs card reader	top	4.3
+RFR_T_SD_CardReader_Near_0.5-1m	acs card reader	top	4.3
+RFR_T_SD_CardReader_Far_5-10m	My_EL_ACS_DOCTHE	top	4.3
+RFR_T_CD_DoorLock_WithCardReader	My_EL_ACS_KHOA_ONLINE	top	4.3
+RFR_T_SD_DoorLock_Electromagnetic	My_EL_ACS_KHOATU	top	4.3
+RFR_T_SD_ExitButton	My_EL_ACS_NUTEXIT	top	4.3
+RFR_T_SD_EmergencyDoorRelease_BreakGlass	My_EL_ACS_NUTKHAN	top	4.3
+RFR_T_SD_EmergencyDoorUnit	BOX:EDU	top	4.3
+RFR_T_SD_PowerAdaptor_220VAC-12VDC	SE.ADAPTER	none	4.3
+RFR_T_SD_CarParkBarrier	BOX:BAR	none	4.3
+RFR_T_SD_CarParkBarrier_ControlButton	BOX:BCB	top	4.3
+RFR_T_SD_CarParkBarrier_ManualControl	BOX:BMC	none	4.3
+RFR_T_SD_CarParkBarrier_WithSensor	BOX:BAR-S	none	4.3
+RFR_T_SD_CarParkReader	long reader	none	4.3
+RFR_T_SD_CarParkCardReader_Proximity	acs card reader	none	4.3
+RFR_T_SD_CarParkControlUnit	BOX:PCU	top	4.3
+RFR_T_SD_Computer_CarPark	BOX:PC	none	4.3
+RFR_T_SD_VehicleLoopSensor	BOX:LS	none	4.3
+RFR_T_CD_IBSAmplifier	My_EL_IBS_MU	top	4.3
+RFR_T_CD_IBSRepeater	My_EL_IBS_RU	top	4.3
+RFR_T_CD_IBSAntenna_Indoor	My_EL_IBS_ANTEN	none	4.3
+RFR_T_CD_IBSSplitter_4Way	My_EL_IBS_CHIA4	none	4.3
+RFR_T_CD_IBSSplitter_6Way	BOX:S6	none	4.3
+RFR_T_CD_IBSSplitter_8Way	BOX:S8	none	4.3
+RFR_T_TD_IBSAntenna_Directional	panel 14 dBi	bottom	4.3
+RFR_T_TD_IBSAntenna_Omni	My_EL_IBS_ANTEN	none	4.3
+RFR_T_TD_IBSCoupler_2Way	coupler	none	4.3
+RFR_T_TD_IBSSplitter_2Way	My_EL_IBS_CHIA2	none	4.3
+RFR_T_TD_IBSSplitter_3Way	BOX:S3	none	4.3
+RFR_T_CD_Speaker_CeilingMounted_6W	My_EL_PA_LOA_TRAN_6W	none	4.3
+RFR_T_CD_Speaker_WallMounted_10W	My_EL_PA_LOA_HOP_10W	right	4.3
+RFR_T_CD_Speaker_Horn_15W	PA.LOA KEN	left	4.3
+RFR_T_CD_PATerminalBox	BOX:TB	top	4.3
+RFR_T_CD_PAAmplifier	BOX:AMP	none	4.3
+RFR_T_SD_VideoDoorPhone_Apartment	My_EL_VDP_MANHINH	top	4.3
+RFR_T_CD_VideoDoorPhone_IP	My_EL_VDP_MANHINH	top	4.3
+RFR_T_CD_VideoDoorPhone_Reception	My_EL_VDP_TIEPTAN	top	4.3
+RFR_T_SD_IntercomHandset_Apartment	WIP2	top	4.3
+RFR_T_SD_IntercomHandset_Guard	WIP2	top	4.3
+RFR_T_SD_IntercomHandset_Visitor	WIP2	top	4.3
+RFR_T_CD_IntercomPhone_LiftLobby	My_EL_VDP_SANH	top	4.3
+RFR_T_SD_AVDistributionUnit_2Way	BOX:DU2	none	4.3
+RFR_T_SD_AVDistributionUnit_4Way	BOX:DU4	none	4.3
+RFR_T_SD_DoorBell	BOX:DB	top	4.3
+RFR_T_CD_DoorBellButton_Apartment	BOX:DBB	top	4.3

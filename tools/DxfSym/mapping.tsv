@@ -1,0 +1,88 @@
+# family (= symbol name)	DWG block or BOX:<text>	wall side (none = centred: ceiling/floor/desk)	max size mm (paper, 1:100)
+RFR_T_FA_SmokeDetector_Addressable	smok	none	4.3
+RFR_T_FA_SmokeDetector_Conventional	smok	none	4.3
+RFR_T_FA_HeatDetector_Addressable	HEAT	none	4.3
+RFR_T_FA_HeatDetector_Conventional	HEAT	none	4.3
+RFR_T_FA_FireAlarmControlPanel	BOX:FACP	top	4.3
+RFR_T_FA_AddressableModule	INTERFACE MODULE	none	4.3
+RFR_T_FA_ManualCallPoint_Addressable	XREFF MB BAO CHAY$0$NUT NHAN KHAN LOAI DIA CHI	top	4.3
+RFR_T_FA_AlarmBell	BELL	bottom	4.3
+RFR_T_FA_HornStrobe_Addressable	BELL	bottom	4.3
+RFR_T_FA_HornStrobe_Conventional	BELL	bottom	4.3
+RFR_T_FA_SounderStrobe_WallMounted	BELL	bottom	4.3
+RFR_T_FA_BeamSmokeDetector_Receiver	BOX:BDR	top	4.3
+RFR_T_FA_BeamSmokeDetector_Transmitter	BOX:BDT	top	4.3
+RFR_T_FA_EndOfLineResistor	BOX:EOL	none	4.3
+RFR_T_FA_JunctionBox	XREFF SO DO NGUYEN LY BAO CHAY$0$J.BOX	none	4.3
+RFR_T_FA_FlameDetector	BOX:FLD	top	4.3
+RFR_T_FA_GasDetector	BOX:GD	top	4.3
+RFR_T_DD_WifiAccessPoint_CeilingMounted	PUBLIC ACCESS POINT	none	4.3
+RFR_T_DD_WifiAccessPoint_WallMounted	PUBLIC ACCESS POINT	top	4.3
+RFR_T_DD_DataOutlet_Single	Data	top	4.3
+RFR_T_DD_DataOutlet_Double	2xRJ45	top	4.3
+RFR_T_DD_DataOutlet_Single_FloorMounted	Data	none	4.3
+RFR_T_DD_TelephoneOutlet	TELEPHONE JACK	top	4.3
+RFR_T_DD_TelephoneOutlet_FloorMounted	TELEPHONE JACK	none	4.3
+RFR_T_DD_MediaBox_Apartment	MMB	top	4.3
+RFR_T_DD_MediaBox_Office	MMB	top	4.3
+RFR_T_DD_MainDistributionFrame	BOX:MDF	top	4.3
+RFR_T_DD_IntermediateDistributionFrame	BOX:IDF	top	4.3
+RFR_T_DD_FloorDistributionFrame	BOX:FDF	top	4.3
+RFR_T_DD_FiberOpticDistributionFrame	BOX:ODF	top	4.3
+RFR_T_EE_NetworkRack	BOX:RACK	top	4.3
+RFR_T_EE_TelecomCabinet	BOX:TEL	top	4.3
+RFR_T_SD_Camera_FixedDome	XREFF SDNL ELV$0$IP CAMERA MINI DOME	none	4.3
+RFR_T_SD_Camera_SpeedDome	A$Ce10d20f7	none	4.3
+RFR_T_SD_Camera_Bullet	A$C38774e5e	left	4.3
+RFR_T_SD_CameraController	BOX:CC	none	4.3
+RFR_T_SD_NetworkVideoRecorder	BOX:NVR	none	4.3
+RFR_T_SD_CCTVMonitor	BOX:MON	none	4.3
+RFR_T_SD_Computer_CCTV	BOX:PC	none	4.3
+RFR_T_SD_CCTVCentralUnit	BOX:CCTV	none	4.3
+RFR_T_SD_AccessControlUnit	MCU	top	4.3
+RFR_T_CD_DoorController	SDCU	top	4.3
+RFR_T_SD_CardReader_Proximity	acs card reader	top	4.3
+RFR_T_SD_CardReader_Near_0.5-1m	acs card reader	top	4.3
+RFR_T_SD_CardReader_Far_5-10m	long reader	top	4.3
+RFR_T_CD_DoorLock_WithCardReader	acs card reader	top	4.3
+RFR_T_SD_DoorLock_Electromagnetic	BOX:EML	top	4.3
+RFR_T_SD_ExitButton	A$C087ca523	top	4.3
+RFR_T_SD_EmergencyDoorRelease_BreakGlass	bg	top	4.3
+RFR_T_SD_EmergencyDoorUnit	BOX:EDU	top	4.3
+RFR_T_SD_PowerAdaptor_220VAC-12VDC	SE.ADAPTER	none	4.3
+RFR_T_SD_CarParkBarrier	BOX:BAR	none	4.3
+RFR_T_SD_CarParkBarrier_ControlButton	BOX:BCB	top	4.3
+RFR_T_SD_CarParkBarrier_ManualControl	BOX:BMC	none	4.3
+RFR_T_SD_CarParkBarrier_WithSensor	BOX:BAR-S	none	4.3
+RFR_T_SD_CarParkReader	long reader	none	4.3
+RFR_T_SD_CarParkCardReader_Proximity	acs card reader	none	4.3
+RFR_T_SD_CarParkControlUnit	BOX:PCU	top	4.3
+RFR_T_SD_Computer_CarPark	BOX:PC	none	4.3
+RFR_T_SD_VehicleLoopSensor	BOX:LS	none	4.3
+RFR_T_CD_IBSAmplifier	BOX:AMP	top	4.3
+RFR_T_CD_IBSRepeater	A$Ca7703354	top	4.3
+RFR_T_CD_IBSAntenna_Indoor	BOX:ANT	none	4.3
+RFR_T_CD_IBSSplitter_4Way	BOX:S4	none	4.3
+RFR_T_CD_IBSSplitter_6Way	BOX:S6	none	4.3
+RFR_T_CD_IBSSplitter_8Way	BOX:S8	none	4.3
+RFR_T_TD_IBSAntenna_Directional	panel 14 dBi	bottom	4.3
+RFR_T_TD_IBSAntenna_Omni	BOX:OMNI	none	4.3
+RFR_T_TD_IBSCoupler_2Way	coupler	none	4.3
+RFR_T_TD_IBSSplitter_2Way	A$C64f20b43	none	4.3
+RFR_T_TD_IBSSplitter_3Way	BOX:S3	none	4.3
+RFR_T_CD_Speaker_CeilingMounted_6W	PA.SC6W	none	4.3
+RFR_T_CD_Speaker_WallMounted_10W	PA.LOA GAN TUONG 6W	right	4.3
+RFR_T_CD_Speaker_Horn_15W	PA.LOA KEN	left	4.3
+RFR_T_CD_PATerminalBox	BOX:TB	top	4.3
+RFR_T_CD_PAAmplifier	BOX:AMP	none	4.3
+RFR_T_SD_VideoDoorPhone_Apartment	vdedc_ss	top	4.3
+RFR_T_CD_VideoDoorPhone_IP	vdedc_ss	top	4.3
+RFR_T_CD_VideoDoorPhone_Reception	Z7600	top	4.3
+RFR_T_SD_IntercomHandset_Apartment	WIP2	top	4.3
+RFR_T_SD_IntercomHandset_Guard	WIP2	top	4.3
+RFR_T_SD_IntercomHandset_Visitor	WIP2	top	4.3
+RFR_T_CD_IntercomPhone_LiftLobby	TELEPHONE JACK	top	4.3
+RFR_T_SD_AVDistributionUnit_2Way	BOX:DU2	none	4.3
+RFR_T_SD_AVDistributionUnit_4Way	BOX:DU4	none	4.3
+RFR_T_SD_DoorBell	BOX:DB	top	4.3
+RFR_T_CD_DoorBellButton_Apartment	BOX:DBB	top	4.3

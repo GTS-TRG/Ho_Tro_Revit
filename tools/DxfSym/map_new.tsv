@@ -1,0 +1,9 @@
+﻿# new families (company standard blocks)
+RFR_T_CD_Speaker_CeilingMounted_3W	My_EL_PA_LOA_TRAN_3W	none	4.3
+RFR_T_CD_SpeakerEVAC_CeilingMounted_1W	My_EL_EVAC_LOA_TRAN_1W	none	4.3
+RFR_T_CD_SpeakerEVAC_CeilingMounted_2W	My_EL_EVAC_LOA_TRAN_2W	none	4.3
+RFR_T_CD_SpeakerEVAC_WallMounted_2W	My_EL_EVAC_LOA_HOP_2W	right	4.3
+RFR_T_CD_ZoneMicrophone	My_EL_PA_MICRO	none	4.3
+RFR_T_DD_WifiAccessPoint_Guestroom	My_EL_DATA_AP_PHONG	bottom	4.3
+RFR_T_SD_Camera_FixedDome_Type2	My_EL_CCTV_DOME2	none	4.3
+RFR_T_SD_Camera_Bullet_Outdoor	My_EL_CCTV_BULLET_NGOAI	right	4.3

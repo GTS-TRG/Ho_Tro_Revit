@@ -1,0 +1,9 @@
+﻿bin/
+obj/
+out*/
+*.user
+*.log
+job2d.tsv*
+log2d.txt
+*.0001.rfa
+*.000?.rfa
